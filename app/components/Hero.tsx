@@ -29,7 +29,7 @@ export default function Hero() {
         <div className="flex-1 flex justify-center md:justify-end">
           <div className="rounded-xl shadow-xl overflow-hidden border border-[#1976d2]/10 max-w-md w-full">
             <Image
-              src="/AppPromo.jpg"
+              src="/AppPromo.png"
               alt="TubeNotes extension panel on a YouTube page"
               width={600}
               height={400}
