@@ -53,7 +53,7 @@ export default function Navbar() {
             className="md:hidden p-2 rounded-md text-gray-600 hover:text-[#1976d2]"
             aria-label="Toggle menu"
           >
-            <svg className="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+            <svg className="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true">
               {open ? (
                 <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M6 18L18 6M6 6l12 12" />
               ) : (
@@ -81,7 +81,7 @@ export default function Navbar() {
             href={CWS_URL}
             target="_blank"
             rel="noopener noreferrer"
-            className="mt-3 block text-center px-4 py-2 rounded-full bg-[#1976d2] text-white text-sm font-semibold hover:bg-[#1565c0]"
+            className="mt-3 block text-center px-4 py-2 rounded-full bg-[#1976d2] text-white text-sm font-semibold hover:bg-[#1565c0] transition-colors"
           >
             Add to Chrome
           </a>
