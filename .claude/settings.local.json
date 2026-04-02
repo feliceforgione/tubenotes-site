@@ -1,0 +1,12 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(bash:*)",
+      "Bash(node -e \"const pkg = require\\('./package.json'\\); console.log\\('@heroicons/react:', pkg.dependencies['@heroicons/react']\\)\")",
+      "Bash(npx next:*)",
+      "Bash(kill %1)",
+      "Bash(wait)",
+      "Bash(npx tsc:*)"
+    ]
+  }
+}
