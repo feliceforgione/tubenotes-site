@@ -9,7 +9,7 @@ export default function Footer() {
           <a href="#terms" className="hover:text-gray-300 transition-colors">
             Terms of Service
           </a>
-          <a href="#terms" className="hover:text-gray-300 transition-colors">
+          <a href="#privacy" className="hover:text-gray-300 transition-colors">
             Privacy Policy
           </a>
         </div>

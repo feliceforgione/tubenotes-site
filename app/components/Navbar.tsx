@@ -81,6 +81,7 @@ export default function Navbar() {
             href={CWS_URL}
             target="_blank"
             rel="noopener noreferrer"
+            onClick={() => setOpen(false)}
             className="mt-3 block text-center px-4 py-2 rounded-full bg-[#1976d2] text-white text-sm font-semibold hover:bg-[#1565c0] transition-colors"
           >
             Add to Chrome

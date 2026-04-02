@@ -38,7 +38,7 @@ export default function Terms() {
           </div>
 
           {/* Privacy Policy */}
-          <div>
+          <div id="privacy">
             <h3 className="text-lg font-bold text-[#1976d2] mb-4">Privacy Policy</h3>
             <div className="space-y-4 text-sm text-gray-600">
               <div>
