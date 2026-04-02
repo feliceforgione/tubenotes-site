@@ -5,6 +5,7 @@ import Audience from "@/app/components/Audience";
 import HowItWorks from "@/app/components/HowItWorks";
 import CTABanner from "@/app/components/CTABanner";
 import Terms from "@/app/components/Terms";
+import Footer from "@/app/components/Footer";
 
 export default function Home() {
   return (
@@ -16,6 +17,7 @@ export default function Home() {
       <HowItWorks />
       <CTABanner />
       <Terms />
+      <Footer />
     </main>
   );
 }
