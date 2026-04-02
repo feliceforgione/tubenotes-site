@@ -1,4 +1,4 @@
-# TubeNotes – Marketing Website
+# TubeNotes Website
 
 Marketing website for the [TubeNotes Chrome extension](https://chromewebstore.google.com/detail/tubenotes-%E2%80%93-youtube-summa/fofnploipdanjioaflcdnfobgfdhecmo) — an AI-powered YouTube summarizer.
 
