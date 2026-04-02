@@ -1,3 +1,5 @@
+import Image from "next/image";
+
 const steps = [
   {
     number: 1,
@@ -49,6 +51,19 @@ export default function HowItWorks() {
               </div>
             </div>
           ))}
+        </div>
+
+        {/* Screenshot */}
+        <div className="mt-12 flex justify-center">
+          <div className="rounded-xl shadow-xl overflow-hidden border border-[#1976d2]/10 max-w-2xl w-full">
+            <Image
+              src="/ToolbarScreenshot.png"
+              alt="TubeNotes panel open on a YouTube video"
+              width={800}
+              height={500}
+              className="w-full h-auto"
+            />
+          </div>
         </div>
 
         {/* Note */}
