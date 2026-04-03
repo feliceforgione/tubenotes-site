@@ -19,9 +19,7 @@ export default function Footer() {
         </div>
         <div className="border-t border-[#2d3748] pt-3 text-center text-sm text-gray-500">
           Issues or questions? Contact us at{" "}
-          <span className="text-blue-400">
-            <DisplaySafeEmail />
-          </span>
+          <DisplaySafeEmail />
         </div>
       </div>
     </footer>
