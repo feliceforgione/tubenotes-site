@@ -8,7 +8,6 @@ export default function DisplaySafeEmail() {
       headers={{
         subject: `${extensionName} Support`,
       }}
-      className="text-blue-400"
     />
   );
 }
