@@ -1,5 +1,5 @@
 import Image from "next/image";
-import { CWS_URL } from "@/app/lib/constants";
+import { chromeWebStoreURL } from "@/app/lib/constants";
 
 export default function Hero() {
   return (
@@ -16,7 +16,7 @@ export default function Hero() {
             through the whole thing.
           </p>
           <a
-            href={CWS_URL}
+            href={chromeWebStoreURL}
             target="_blank"
             rel="noopener noreferrer"
             className="inline-flex items-center px-6 py-3 rounded-full bg-[#1976d2] text-white font-bold text-base hover:bg-[#1565c0] transition-colors shadow-md"

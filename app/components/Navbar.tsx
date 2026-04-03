@@ -2,7 +2,7 @@
 
 import { useState } from "react";
 import Image from "next/image";
-import { CWS_URL } from "@/app/lib/constants";
+import { chromeWebStoreURL } from "@/app/lib/constants";
 
 const navLinks = [
   { label: "Features", href: "#features" },
@@ -20,7 +20,12 @@ export default function Navbar() {
         <div className="flex items-center justify-between h-16">
           {/* Logo + wordmark */}
           <a href="#" className="flex items-center gap-2">
-            <Image src="/logo.png" alt="TubeNotes logo" width={32} height={32} />
+            <Image
+              src="/logo.png"
+              alt="TubeNotes logo"
+              width={32}
+              height={32}
+            />
             <span className="font-bold text-lg text-[#1976d2]">TubeNotes</span>
           </a>
 
@@ -39,7 +44,7 @@ export default function Navbar() {
 
           {/* Desktop CTA */}
           <a
-            href={CWS_URL}
+            href={chromeWebStoreURL}
             target="_blank"
             rel="noopener noreferrer"
             className="hidden md:inline-flex items-center px-4 py-2 rounded-full bg-[#1976d2] text-white text-sm font-semibold hover:bg-[#1565c0] transition-colors"
@@ -53,11 +58,27 @@ export default function Navbar() {
             className="md:hidden p-2 rounded-md text-gray-600 hover:text-[#1976d2]"
             aria-label="Toggle menu"
           >
-            <svg className="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true">
+            <svg
+              className="w-6 h-6"
+              fill="none"
+              stroke="currentColor"
+              viewBox="0 0 24 24"
+              aria-hidden="true"
+            >
               {open ? (
-                <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M6 18L18 6M6 6l12 12" />
+                <path
+                  strokeLinecap="round"
+                  strokeLinejoin="round"
+                  strokeWidth={2}
+                  d="M6 18L18 6M6 6l12 12"
+                />
               ) : (
-                <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M4 6h16M4 12h16M4 18h16" />
+                <path
+                  strokeLinecap="round"
+                  strokeLinejoin="round"
+                  strokeWidth={2}
+                  d="M4 6h16M4 12h16M4 18h16"
+                />
               )}
             </svg>
           </button>
@@ -78,7 +99,7 @@ export default function Navbar() {
             </a>
           ))}
           <a
-            href={CWS_URL}
+            href={chromeWebStoreURL}
             target="_blank"
             rel="noopener noreferrer"
             onClick={() => setOpen(false)}
