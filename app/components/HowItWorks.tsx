@@ -20,7 +20,7 @@ const steps = [
 
 export default function HowItWorks() {
   return (
-    <section id="how-it-works" className="bg-white py-16 px-4 sm:px-6 lg:px-8">
+    <section id="how-it-works" className="bg-white py-16 px-4 sm:px-6 lg:px-8 scroll-mt-10">
       <div className="max-w-6xl mx-auto">
         <h2 className="text-2xl sm:text-3xl font-bold text-center text-gray-900 mb-12">
           Get started in 3 steps
