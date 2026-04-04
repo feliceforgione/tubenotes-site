@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import Script from "next/script";
 import { Geist, Geist_Mono } from "next/font/google";
 import "./globals.css";
 
@@ -28,14 +29,14 @@ export default function RootLayout({
       lang="en"
       className={`${geistSans.variable} ${geistMono.variable} scroll-smooth h-full antialiased`}
     >
-      <head>
-        <script
-          defer
+      <body className="min-h-full flex flex-col">
+        {children}
+        <Script
           src="https://umami.forgeai.dev/script.js"
           data-website-id="4f4c6004-5778-4309-9658-09e30615d9f4"
+          strategy="afterInteractive"
         />
-      </head>
-      <body className="min-h-full flex flex-col">{children}</body>
+      </body>
     </html>
   );
 }
