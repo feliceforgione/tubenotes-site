@@ -6,7 +6,10 @@
     "dev": "next dev",
     "build": "next build",
     "start": "npx serve@latest out -l 3000",
-    "lint": "eslint"
+    "lint": "eslint",
+    "prepare": "husky",
+    "scan": "grype dir:. --only-fixed --fail-on critical",
+    "scan:image": "sh scripts/scan-image.sh"
   },
   "dependencies": {
     "@heroicons/react": "^2.2.0",
@@ -23,6 +26,7 @@
     "@types/react-dom": "^19",
     "eslint": "^9.39.4",
     "eslint-config-next": "16.5.0",
+    "husky": "^9.1.7",
     "tailwindcss": "^4.2.2",
     "typescript": "^6.0.2"
   }
